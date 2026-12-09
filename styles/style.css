@@ -353,16 +353,15 @@ img {
   margin: 0 auto;
   position: relative;
   min-height: calc(100vh - 170px);
-  padding: 20px 0 40px;
+  padding: 90px 0 40px;
 }
 
 .info__container-article {
-  margin-top: auto;
-  margin-bottom: auto;
+  margin: auto;
   display: block;
   flex: 1 1 0;
   min-width: 0;
-  max-width: 720px;
+  max-width: 450px;
   padding: 20px 20px 20px 0;
 }
 
@@ -371,6 +370,8 @@ img {
   justify-content: space-between;
   width: auto;
   flex: 0 0 auto;
+  align-self: flex-start;
+  margin-top: 55px;
 }
 
 .info__title {
@@ -379,7 +380,7 @@ img {
   font-size: 1.26rem;
   letter-spacing: 0.02em;
   padding: 10px;
-  margin-top: 0;
+  margin-top: 15px;
   font-weight: 300;
 }
 
@@ -631,7 +632,16 @@ img {
 
   .info__container-article {
     width: 100%;
+    max-width: none;
     padding: 10px;
+  }
+
+  .info__title {
+    margin-top: 0;
+  }
+
+  .info__container-img {
+    margin-top: 0;
   }
 
   .info__img {
